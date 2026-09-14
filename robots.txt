@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://theongoingrealty.com/sitemap.xml
